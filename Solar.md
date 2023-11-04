@@ -1,1 +1,1 @@
-Solar controller
+Solar charger controller
