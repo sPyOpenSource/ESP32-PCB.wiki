@@ -1,1 +1,1 @@
-Solar charger controller
+A solar charger controller is a device that regulates the charging and discharging of a battery connected to a solar panel. It protects the battery from overcharging, overdischarging, overvoltage, and reverse current. It also optimizes the power output of the solar panel and the battery life.
