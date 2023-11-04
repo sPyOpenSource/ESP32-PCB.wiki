@@ -1,1 +1,1 @@
-minikame based on ESP32
+Minikame is a project based on ESP32. It uses eight servo motors, a 3D-printed body, and an ESP32 with a shield. The robot can perform various movements and animations, such as walking, dancing, or jumping.
