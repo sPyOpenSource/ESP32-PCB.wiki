@@ -3,5 +3,10 @@ Welcome to the ESP32-PCB wiki!
 PCB with ESP32
 
 # Drone
+Flying robot
+
 # MiniKame
-# Solar Charger
+Walking robot
+
+# Solar Power
+Solar charger controller
