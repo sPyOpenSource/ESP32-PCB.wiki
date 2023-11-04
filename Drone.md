@@ -1,1 +1,1 @@
-mini drone
+mini drone based on ESP32
