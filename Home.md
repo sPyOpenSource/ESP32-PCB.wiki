@@ -1,12 +1,12 @@
 Welcome to the ESP32-PCB wiki!
 
-PCB with ESP32
+In this repository you'll found KiCad project which a PCB is created with ESP32 module.
 
 # Drone
-Flying robot
+Fly control for drone.
 
 # MiniKame
-Walking robot
+main board for walking robot.
 
 # Solar Power
-Solar charger controller
+Solar charger controller board.
