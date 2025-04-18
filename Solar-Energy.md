@@ -1,4 +1,4 @@
-# Solar charger
+# The Solar charger
 A solar charger controller is a device that regulates the charging and discharging of a battery connected to a solar panel. It protects the battery from overcharging, overdischarging, overvoltage, and reverse current. It also optimizes the power output of the solar panel and the battery life.
 
 It is a device that can convert sunlight into electricity and charge your gadgets, such as phones, tablets, cameras, or laptops. Solar chargers are useful for outdoor activities, such as camping, hiking, or traveling, where you may not have access to a power outlet. Solar chargers can also help you save money and reduce your environmental impact by using renewable energy.
