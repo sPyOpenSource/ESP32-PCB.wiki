@@ -1,2 +1,1 @@
-We are building a drone based on ESP32.
-It is a type of unmanned aerial vehicle (UAV) that can fly autonomously or remotely controlled by a human operator. It can be used for various purposes, such as photography, videography, delivery, surveillance, agriculture, entertainment, and more. It come in different shapes, sizes, and features, depending on their design and function.
+We are building a drone based on ESP32S3. It is a mini drone that can fly autonomously or remotely controlled by a human. It can be used for various purposes, such as a toy. It can be added more features, depending on their your design.
