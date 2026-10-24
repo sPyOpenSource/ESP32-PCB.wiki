@@ -23,7 +23,7 @@ The board was never manufactured. I built it on a breadboard instead; the layout
 Design the telemetry (what you want to measure) before you freeze the schematic. Here the four CoAP measurements drove the current-sense topology, but because the board was never spun, I never validated whether the sense resistors and dividers actually gave usable accuracy. Next time I'd build a minimal measurable prototype before committing to the full schematic.
 
 
-## Motor driver: ESP32-S3 breakout + klepcontroller
+## Motor driver: ESP32-S3 breakout
 
 ### Purpose
 Two motor-driver-adjacent boards in the repo serve different roles:
