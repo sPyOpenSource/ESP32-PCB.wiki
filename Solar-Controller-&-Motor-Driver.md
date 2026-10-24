@@ -1,4 +1,4 @@
-# Two ESP32 Boards from the KiCad Repo — Solar Controller & Motor Driver
+# Two ESP32 Boards from the KiCad Repo
 
 This repo ([ESP32-PCBs](https://github.com/sPyOpenSource/ESP32-PCB)) collects KiCad designs for ESP32-based boards: a mini drone flight controller, an RC car / motor driver, a solar charger, a Tesla coil driver, a bike light, and a walking robot. In this post I look closely at two of them — the **solar controller** and the **motor driver** — walking through what each board does, the schematic and layout choices behind it, and the lessons I'd carry into the next design.
 
